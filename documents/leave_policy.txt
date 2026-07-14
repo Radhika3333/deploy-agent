@@ -1,0 +1,13 @@
+  Company Leave Policy - 2026                                                               
+   
+  Annual Leave: Every employee gets 24 days of paid leave per year.                         
+  Sick Leave: 12 days of sick leave per year. Doctor's certificate required for more than 2 
+  consecutive days.                                                                         
+  Casual Leave: 6 days of casual leave per year. Cannot be carried forward.
+  Maternity Leave: 26 weeks of paid maternity leave for women employees.                    
+  Paternity Leave: 2 weeks of paid paternity leave.                                       
+  Work From Home: Employees can work from home up to 3 days per week with manager approval. 
+  Public Holidays: 12 public holidays per year as per the official holiday calendar.
+  Leave Encashment: Unused annual leave can be encashed at the end of the year, maximum 10  
+  days.                                                                                     
+  EOF

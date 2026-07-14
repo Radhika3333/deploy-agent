@@ -1,0 +1,12 @@
+  Employee Onboarding Process
+                                                                                            
+  Day 1: Welcome session with HR. Collect laptop, ID card, and access credentials.          
+  Day 1-3: Complete mandatory compliance training modules on the learning portal.           
+  Week 1: Meet with your team lead and get assigned a buddy for the first month.            
+  Week 1-2: Set up development environment. Access to GitHub, Jira, and Slack will be       
+  provided.                                                                                 
+  Week 2: Shadow a senior team member on an ongoing project.                                
+  Month 1: Complete onboarding checklist and have a one-on-one with your manager.           
+  Probation: 6 months probation period. Performance review at 3 months and 6 months.        
+  Confirmation: After successful probation, employee is confirmed as a permanent employee.  EOF
+

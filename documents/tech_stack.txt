@@ -1,0 +1,13 @@
+  Engineering Tech Stack                                                                    
+                                                                                            
+  Frontend: React 18 with TypeScript, Tailwind CSS, Next.js for server-side rendering.      
+  Backend: Node.js with Express for REST APIs, FastAPI (Python) for AI services.            
+  Database: PostgreSQL for relational data, MongoDB for document storage, Redis for caching.
+  AI/ML: OpenAI GPT-4o for chat features, LangChain for agent orchestration, PGVector for   
+  embeddings.                                                                               
+  Infrastructure: AWS (EC2, RDS, S3, Lambda), Docker, Kubernetes (EKS), Terraform for IaC.  
+  CI/CD: GitHub Actions for build and deploy, Argo CD for GitOps-based deployments.         
+  Monitoring: Datadog for APM, PagerDuty for alerting, ELK stack for logs.                  
+  Version Control: Git with GitHub. Branch strategy: main, develop, feature branches.       
+  EOF
+
